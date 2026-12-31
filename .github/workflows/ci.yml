@@ -1,0 +1,50 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        node: [20, 22, 24]
+        include:
+          - { os: windows-latest, node: 24 }
+          - { os: macos-latest, node: 24 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --version
+      - name: Sources file is well formed
+        run: node scripts/check-sources.mjs
+      - name: Tests (offline)
+        run: node --test
+      - name: The committed index loads and the server answers
+        run: |
+          node -e "
+            const { spawn } = require('node:child_process');
+            const p = spawn(process.execPath, ['scripts/mcp-stdio.mjs'], { stdio: ['pipe', 'pipe', 'inherit'] });
+            let out = '';
+            p.stdout.on('data', (d) => { out += d; });
+            const send = (m) => p.stdin.write(JSON.stringify(m) + '\n');
+            send({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'ci', version: '0' } } });
+            send({ jsonrpc: '2.0', method: 'notifications/initialized' });
+            send({ jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'search_jobs', arguments: { limit: 3 } } });
+            p.stdin.end();
+            p.on('close', () => {
+              const lines = out.trim().split('\n').map((l) => JSON.parse(l));
+              const call = lines.find((l) => l.id === 2);
+              if (!call || call.error || call.result.isError) { console.error(out); process.exit(1); }
+              console.log('index as_of', call.result.structuredContent.as_of, 'total', call.result.structuredContent.total);
+            });
+          "
