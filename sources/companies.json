@@ -1,0 +1,848 @@
+{
+  "$comment": "The companies this index reads, and where each publishes its jobs. This file is the project's main asset: add a company by adding an entry (see CONTRIBUTING.md), then run `npm run check-sources`. type: tech_company (startups, software and IT services firms: all roles are indexed), enterprise (banks, telcos, insurers, retailers: only technical roles), ngo (foundations and non-profits: only technical roles), global (companies headquartered outside Africa that hire in Africa: only Africa-located roles). roles: optionally force 'all' or 'tech'. hq: ISO 3166-1 alpha-2 code of the headquarters country.",
+  "schema": 1,
+  "updated": "2026-12-31",
+  "companies": [
+    {
+      "slug": "absa-group",
+      "name": "Absa Group",
+      "website": "https://www.absa.africa",
+      "hq": "ZA",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "absa/wd3/absacareersite"
+        }
+      ]
+    },
+    {
+      "slug": "afreximbank",
+      "name": "Afreximbank",
+      "website": "https://www.afreximbank.com",
+      "hq": "EG",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "Afreximbank"
+        }
+      ]
+    },
+    {
+      "slug": "alerzo",
+      "name": "Alerzo",
+      "website": "https://alerzo.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "Alerzo"
+        }
+      ]
+    },
+    {
+      "slug": "alx-africa",
+      "name": "ALX Africa",
+      "website": "https://www.alxafrica.com",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "alxafrica"
+        }
+      ]
+    },
+    {
+      "slug": "bcx",
+      "name": "BCX",
+      "website": "https://www.bcx.co.za",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "bcx"
+        }
+      ]
+    },
+    {
+      "slug": "bolt",
+      "name": "Bolt",
+      "website": "https://bolt.eu",
+      "hq": "EE",
+      "type": "global",
+      "boards": [
+        {
+          "ats": "ashby",
+          "board": "bolt"
+        }
+      ]
+    },
+    {
+      "slug": "busha",
+      "name": "Busha",
+      "website": "https://busha.io",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "busha"
+        }
+      ]
+    },
+    {
+      "slug": "chowdeck",
+      "name": "Chowdeck",
+      "website": "https://chowdeck.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "chowdeck"
+        }
+      ]
+    },
+    {
+      "slug": "fairmoney",
+      "name": "FairMoney",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "fairmoney"
+        }
+      ]
+    },
+    {
+      "slug": "fhi-360",
+      "name": "FHI 360",
+      "website": "https://www.fhi360.org",
+      "hq": "US",
+      "type": "ngo",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "fhi/wd1/FHI_360_External_Career_Portal"
+        }
+      ]
+    },
+    {
+      "slug": "flutterwave",
+      "name": "Flutterwave",
+      "website": "https://flutterwave.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "flutterwave"
+        }
+      ]
+    },
+    {
+      "slug": "ford-foundation",
+      "name": "Ford Foundation",
+      "website": "https://www.fordfoundation.org",
+      "hq": "US",
+      "type": "ngo",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "fordfoundation/wd1/FordFoundationCareerPage"
+        }
+      ]
+    },
+    {
+      "slug": "gates-foundation",
+      "name": "Gates Foundation",
+      "website": "https://www.gatesfoundation.org",
+      "hq": "US",
+      "type": "ngo",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "gatesfoundation/wd1/gates"
+        }
+      ]
+    },
+    {
+      "slug": "gokada",
+      "name": "Gokada",
+      "website": "https://gokada.ng",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "Gokada"
+        }
+      ]
+    },
+    {
+      "slug": "helium-health",
+      "name": "Helium Health",
+      "website": "https://heliumhealth.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "helium-health"
+        }
+      ]
+    },
+    {
+      "slug": "interswitch",
+      "name": "Interswitch",
+      "website": "https://www.interswitchgroup.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "interswitch"
+        }
+      ]
+    },
+    {
+      "slug": "irc",
+      "name": "International Rescue Committee",
+      "website": "https://www.rescue.org",
+      "hq": "US",
+      "type": "ngo",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "theirc/wd1/External_Careers"
+        }
+      ]
+    },
+    {
+      "slug": "jumia",
+      "name": "Jumia",
+      "website": "https://group.jumia.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "jumia"
+        }
+      ]
+    },
+    {
+      "slug": "kuda",
+      "name": "Kuda",
+      "website": "https://kuda.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "kuda"
+        }
+      ]
+    },
+    {
+      "slug": "kwara",
+      "name": "Kwara",
+      "website": "https://kwara.com",
+      "hq": "KE",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "kwara"
+        }
+      ]
+    },
+    {
+      "slug": "lemfi",
+      "name": "LemFi",
+      "website": "https://lemfi.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "ashby",
+          "board": "lemfi"
+        }
+      ]
+    },
+    {
+      "slug": "lifecheq",
+      "name": "LifeCheq",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "lifecheq"
+        }
+      ]
+    },
+    {
+      "slug": "luno",
+      "name": "Luno",
+      "website": "https://www.luno.com",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "luno"
+        }
+      ]
+    },
+    {
+      "slug": "m-kopa",
+      "name": "M-KOPA",
+      "website": "https://m-kopa.com",
+      "hq": "KE",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "ashby",
+          "board": "m-kopa"
+        }
+      ]
+    },
+    {
+      "slug": "mama-money",
+      "name": "Mama Money",
+      "website": "https://www.mamamoney.co.za",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "lever",
+          "board": "mamamoney"
+        },
+        {
+          "ats": "smartrecruiters",
+          "board": "mamamoney"
+        }
+      ]
+    },
+    {
+      "slug": "max-ng",
+      "name": "Max.ng",
+      "website": "https://max.ng",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "max-drive-1"
+        }
+      ]
+    },
+    {
+      "slug": "moniepoint",
+      "name": "Moniepoint",
+      "website": "https://moniepoint.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "moniepoint"
+        },
+        {
+          "ats": "workable",
+          "board": "moniepoint"
+        }
+      ]
+    },
+    {
+      "slug": "mpharma",
+      "name": "mPharma",
+      "website": "https://mpharma.com",
+      "hq": "GH",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "mPharma"
+        }
+      ]
+    },
+    {
+      "slug": "naspers",
+      "name": "Naspers",
+      "website": "https://www.naspers.com",
+      "hq": "ZA",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "ashby",
+          "board": "naspers"
+        }
+      ]
+    },
+    {
+      "slug": "nomba",
+      "name": "Nomba",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "nomba"
+        }
+      ]
+    },
+    {
+      "slug": "offerzen",
+      "name": "OfferZen",
+      "website": "https://www.offerzen.com",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "offerzen"
+        }
+      ]
+    },
+    {
+      "slug": "old-mutual",
+      "name": "Old Mutual",
+      "website": "https://www.oldmutual.com",
+      "hq": "ZA",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "oldmutual/wd3/old_mutual_careers"
+        }
+      ]
+    },
+    {
+      "slug": "onepipe",
+      "name": "OnePipe",
+      "website": "https://onepipe.io",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "onepipe"
+        }
+      ]
+    },
+    {
+      "slug": "opay",
+      "name": "OPay",
+      "website": "https://opayweb.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "OPay"
+        },
+        {
+          "ats": "smartrecruiters",
+          "board": "OPayNigeria"
+        }
+      ]
+    },
+    {
+      "slug": "openbox",
+      "name": "OpenBox",
+      "website": "https://www.openboxsoftware.com",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "recruitee",
+          "board": "openboxsoftware"
+        }
+      ]
+    },
+    {
+      "slug": "outsurance",
+      "name": "OUTsurance",
+      "website": "https://www.outsurance.co.za",
+      "hq": "ZA",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "outsurance"
+        }
+      ]
+    },
+    {
+      "slug": "ozow",
+      "name": "Ozow",
+      "website": "https://www.ozow.com",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "ashby",
+          "board": "ozow"
+        }
+      ]
+    },
+    {
+      "slug": "paga",
+      "name": "Paga",
+      "website": "https://www.mypaga.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "Pagatech"
+        }
+      ]
+    },
+    {
+      "slug": "palmpay",
+      "name": "PalmPay",
+      "website": "https://www.palmpay.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "palmpay"
+        },
+        {
+          "ats": "workable",
+          "board": "palmpay"
+        }
+      ]
+    },
+    {
+      "slug": "path",
+      "name": "PATH",
+      "website": "https://www.path.org",
+      "hq": "US",
+      "type": "ngo",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "path/wd1/external"
+        }
+      ]
+    },
+    {
+      "slug": "paystack",
+      "name": "Paystack",
+      "website": "https://paystack.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "paystack"
+        }
+      ]
+    },
+    {
+      "slug": "piggyvest",
+      "name": "Piggyvest",
+      "website": "https://www.piggyvest.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "piggyvest"
+        }
+      ]
+    },
+    {
+      "slug": "raenest",
+      "name": "Raenest",
+      "website": "https://raenest.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "raenest"
+        }
+      ]
+    },
+    {
+      "slug": "reliance-health",
+      "name": "Reliance Health",
+      "website": "https://reliancehealth.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "get-reliance-health"
+        }
+      ]
+    },
+    {
+      "slug": "renda",
+      "name": "Renda",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "renda"
+        }
+      ]
+    },
+    {
+      "slug": "renmoney",
+      "name": "Renmoney",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "renmoney"
+        }
+      ]
+    },
+    {
+      "slug": "sabi",
+      "name": "Sabi",
+      "website": "https://sabi.am",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "sabi"
+        }
+      ]
+    },
+    {
+      "slug": "sahl",
+      "name": "Sahl",
+      "hq": "EG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "recruitee",
+          "board": "sahl"
+        }
+      ]
+    },
+    {
+      "slug": "seedstars",
+      "name": "Seedstars",
+      "website": "https://seedstars.com",
+      "hq": "CH",
+      "type": "global",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "Seedstars"
+        }
+      ]
+    },
+    {
+      "slug": "silafrica",
+      "name": "Silafrica",
+      "website": "https://silafrica.com",
+      "hq": "KE",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "Silafrica"
+        }
+      ]
+    },
+    {
+      "slug": "takealot",
+      "name": "Takealot Group",
+      "website": "https://www.takealot.com",
+      "hq": "ZA",
+      "type": "enterprise",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "takealotcom"
+        }
+      ]
+    },
+    {
+      "slug": "tala",
+      "name": "Tala",
+      "website": "https://tala.co",
+      "hq": "US",
+      "type": "global",
+      "boards": [
+        {
+          "ats": "lever",
+          "board": "tala"
+        }
+      ]
+    },
+    {
+      "slug": "teamapt",
+      "name": "TeamApt",
+      "website": "https://teamapt.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "teamapt"
+        }
+      ]
+    },
+    {
+      "slug": "techno-brain",
+      "name": "Techno Brain",
+      "website": "https://technobrain.com",
+      "hq": "KE",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "TechnoBrain"
+        }
+      ]
+    },
+    {
+      "slug": "thndr",
+      "name": "THNDR",
+      "hq": "EG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "ashby",
+          "board": "thndr"
+        }
+      ]
+    },
+    {
+      "slug": "thunes",
+      "name": "Thunes",
+      "website": "https://www.thunes.com",
+      "hq": "SG",
+      "type": "global",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "thunes"
+        }
+      ]
+    },
+    {
+      "slug": "ulesson",
+      "name": "uLesson",
+      "website": "https://ulesson.com",
+      "hq": "NG",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "uLesson"
+        }
+      ]
+    },
+    {
+      "slug": "watu-credit",
+      "name": "Watu Credit",
+      "website": "https://watucredit.com",
+      "hq": "KE",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "smartrecruiters",
+          "board": "WatuCredit"
+        }
+      ]
+    },
+    {
+      "slug": "wave",
+      "name": "Wave",
+      "website": "https://www.wave.com",
+      "hq": "SN",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "wavemm1"
+        }
+      ]
+    },
+    {
+      "slug": "workpay",
+      "name": "Workpay",
+      "website": "https://workpay.africa",
+      "hq": "KE",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "workpay"
+        }
+      ]
+    },
+    {
+      "slug": "world-vision",
+      "name": "World Vision International",
+      "website": "https://www.wvi.org",
+      "hq": "US",
+      "type": "ngo",
+      "boards": [
+        {
+          "ats": "workday",
+          "board": "worldvision/wd1/WorldVisionInternational"
+        }
+      ]
+    },
+    {
+      "slug": "yoco",
+      "name": "Yoco",
+      "website": "https://www.yoco.com",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "workable",
+          "board": "yoco"
+        }
+      ]
+    },
+    {
+      "slug": "zando",
+      "name": "Zando",
+      "website": "https://www.zando.co.za",
+      "hq": "ZA",
+      "type": "tech_company",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "zando"
+        }
+      ]
+    },
+    {
+      "slug": "zipline",
+      "name": "Zipline",
+      "website": "https://www.zipline.com",
+      "hq": "US",
+      "type": "global",
+      "boards": [
+        {
+          "ats": "greenhouse",
+          "board": "flyzipline"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+Data licence: CC BY-SA 4.0
+==========================
+
+The code of this project is under the MIT licence (see LICENSE). The data it
+produces is under a different licence:
+
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+The data is:
+
+  data/jobs.json            the index: one record per posting
+  data/descriptions.json    the text of each posting
+  data/llms.txt             a short summary of the index
+  sources/companies.json    the list of employers and where they publish jobs
+
+What this means in practice
+---------------------------
+You may copy, redistribute and build on the data, including commercially,
+provided that you:
+
+  1. give credit: "africa-jobs-mcp (github.com/alfredshingai/africa-jobs-mcp),
+     data under CC BY-SA 4.0";
+  2. share alike: a database that includes this data must itself be offered
+     under CC BY-SA 4.0 or a compatible licence.
+
+The text of each posting (data/descriptions.json) was written by the
+employer that published it. The employers keep their rights in that text; it
+is reproduced here only to help people find and evaluate the posting, and it
+is removed from the index when the employer removes the posting.
+
+Employers that do not want their postings indexed can open an issue titled
+"Remove <company>" and the entry will be deleted from sources/companies.json
+at the next rebuild. The crawler also honours robots.txt and the opt-out list
+that SmartRecruiters publishes (see METHODOLOGY.md).

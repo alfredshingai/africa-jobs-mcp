@@ -1,0 +1,8 @@
+node_modules/
+npm-debug.log*
+.env
+.env.*
+.DS_Store
+Thumbs.db
+# scratch log of the last crawl; the index itself (jobs.json, descriptions.json, llms.txt) is committed
+data/_crawl.log

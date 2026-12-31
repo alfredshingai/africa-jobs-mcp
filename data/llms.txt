@@ -1,0 +1,15 @@
+# Africa Jobs MCP
+
+> An open index of tech jobs across Africa, built for AI agents. Data as of 2026-12-31T18:57:18.561Z.
+
+406 open postings from 27 employers (390 located in Africa, 95 in technical roles).
+By country: NG: 183, ZA: 48, CI: 24, EG: 20, KE: 17, CD: 17, GH: 12, RW: 8, CM: 7, SN: 6, UG: 5, ET: 5.
+By role: sales: 62, risk-compliance: 51, hr: 37, operations: 30, other: 28, marketing: 24, product: 23, data: 21, logistics: 17, finance: 16.
+
+## How to use it
+- MCP server: tools `search_jobs`, `get_jobs`, `match_jobs`, `similar_jobs`, `list_filters` (stdio and Streamable HTTP).
+- Raw data: data/jobs.json (index) and data/descriptions.json (posting text).
+- Every posting links back to the employer's own page; apply there. Nothing here is an offer of employment.
+
+## Where it comes from
+Only the public job boards employers publish on (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Workday), read politely under each platform's robots.txt. See sources/companies.json and METHODOLOGY.md.

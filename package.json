@@ -1,0 +1,23 @@
+{
+  "name": "africa-jobs-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets AI agents find tech jobs across Africa: a daily index of employers' own job boards, searchable by country, role, skills and salary. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "alfredshingai",
+  "homepage": "https://github.com/alfredshingai/africa-jobs-mcp#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/alfredshingai/africa-jobs-mcp.git" },
+  "bugs": { "url": "https://github.com/alfredshingai/africa-jobs-mcp/issues" },
+  "keywords": ["mcp", "model-context-protocol", "jobs", "africa", "tech-jobs", "job-search", "agent-tools", "greenhouse", "lever", "ashby", "workday"],
+  "engines": { "node": ">=20" },
+  "bin": { "africa-jobs-mcp": "./scripts/mcp-stdio.mjs" },
+  "files": ["lib/", "scripts/", "sources/", "data/", "METHODOLOGY.md", "LICENSE", "LICENSE-DATA"],
+  "scripts": {
+    "start": "node scripts/mcp-stdio.mjs",
+    "serve": "node scripts/serve-http.mjs",
+    "crawl": "node scripts/crawl.mjs",
+    "check-sources": "node scripts/check-sources.mjs",
+    "discover": "node scripts/discover.mjs",
+    "test": "node --test"
+  }
+}

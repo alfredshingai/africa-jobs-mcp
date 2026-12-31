@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.alfredshingai/africa-jobs-mcp",
+  "description": "Tech jobs across Africa for AI agents: a daily index of employers' own job boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Workday), searchable by country, role, skills and salary. Zero dependencies; nothing about the user is stored or sent anywhere.",
+  "repository": { "url": "git+https://github.com/alfredshingai/africa-jobs-mcp.git", "source": "github" },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "africa-jobs-mcp",
+      "transport": { "type": "stdio" }
+    }
+  ],
+  "remotes": []
+}
