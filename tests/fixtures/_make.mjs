@@ -30,7 +30,7 @@ if (RAW) {
 const ua = { headers: { accept: "text/html" } };
 const listing = await http.request("https://careers.smartrecruiters.com/renda/", ua);
 const posting = await http.request("https://jobs.smartrecruiters.com/renda/744000037989045-people-operations-specialist", ua);
-const strip = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/gi, "").replace(/\s{2,}/g, " ");
+const strip = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/gi, "").replace(/AIza[A-Za-z0-9_-]{30,}/g, "[REDACTED]").replace(/\s{2,}/g, " ");
 await writeFile(join(OUT, "smartrecruiters-listing.html"), strip(listing.text));
 await writeFile(join(OUT, "smartrecruiters-posting.html"), strip(posting.text));
 console.log("fixtures written:", RAW ? "greenhouse, lever, ashby, workable, recruitee, workday + " : "", "smartrecruiters (listing", listing.status, listing.text.length, "B; posting", posting.status, posting.text.length, "B)");

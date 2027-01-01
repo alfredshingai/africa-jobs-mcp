@@ -2,7 +2,9 @@
 
 **An MCP server that lets an AI agent find tech jobs in Africa.** Free, open source, zero dependencies.
 
-**Landing page: <https://alfredshingai.dev/africa-jobs-mcp/>** — what it is, how to connect your agent, and a live search over the index.
+**Live site: <https://africa-jobs-mcp.pages.dev/>** — what it is, how to connect your agent, and a live search over the index.
+
+[![Screenshot of the Africa Jobs MCP live site](site/assets/site-screenshot.png)](https://africa-jobs-mcp.pages.dev/)
 
 It is a daily index of the job boards African employers publish themselves — fintechs in Lagos and Nairobi, banks in Cairo and Johannesburg, startups in Accra, Dakar and Kigali — rebuilt from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday boards, and exposed as five tools any MCP client can call: Claude Desktop, Cursor, Zed, Continue, or an agent you wrote.
 
