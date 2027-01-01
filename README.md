@@ -65,6 +65,8 @@ fly launch --no-deploy && fly deploy        # endpoint: https://<app>.fly.dev/mc
 docker build -t africa-jobs-mcp . && docker run -p 8787:8787 africa-jobs-mcp
 ```
 
+The Cloudflare Pages project deploys from GitHub Actions on changes to the site or index, and after each successful daily crawl. Add a Cloudflare API token with **Account → Cloudflare Pages → Edit** permission as the repository Actions secret `CLOUDFLARE_API_TOKEN`; the account ID is configured as the repository variable `CLOUDFLARE_ACCOUNT_ID`. Deployments are skipped with a warning until the token is configured.
+
 A hosted endpoint's data is only as fresh as the image: redeploy after the daily crawl, or mount a fresh `jobs.json` / `descriptions.json` at `/app/data` (`AFRICA_JOBS_DATA_DIR`). Add the URL to `server.json` (`remotes`) and the landing page once it is live. There is no authentication built in — the server is read-only and holds no user data, but put a rate limit in front of it.
 
 ### Use the data without MCP

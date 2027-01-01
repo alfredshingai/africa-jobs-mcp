@@ -6,6 +6,10 @@ on:
   push:
     branches: [main]
     paths: ["site/**", "data/jobs.json", ".github/workflows/pages.yml"]
+  workflow_run:
+    workflows: ["daily crawl"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -19,6 +23,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
