@@ -1,6 +1,7 @@
 # Rebuilds data/ from every board in sources/companies.json once a day and commits the result.
 # The crawl is polite by construction (robots.txt, one request at a time per host, long intervals on
 # platforms that throttle; see METHODOLOGY.md), so it takes a while on purpose.
+# Pushes with the write deploy key that is allowed to bypass the main branch ruleset.
 name: daily crawl
 
 on:
@@ -21,6 +22,8 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.CRAWL_DEPLOY_KEY }}
       - uses: actions/setup-node@v4
         with:
           node-version: 24
