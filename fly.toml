@@ -1,0 +1,29 @@
+# Fly.io configuration for a hosted Streamable HTTP endpoint.
+#   fly launch --no-deploy   (or: fly apps create africa-jobs-mcp)   then   fly deploy
+# The app name must be unique on Fly; change it if it is taken.
+app = "africa-jobs-mcp"
+primary_region = "jnb" # Johannesburg: closest to most of the index's job seekers
+
+[build]
+  dockerfile = "Dockerfile"
+
+[http_service]
+  internal_port = 8787
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [http_service.http_options]
+    # MCP clients keep a request open while the model works; do not cut them off early
+    idle_timeout = 120
+
+  [[http_service.checks]]
+    interval = "15s"
+    timeout = "3s"
+    method = "GET"
+    path = "/health"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

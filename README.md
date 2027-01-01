@@ -2,6 +2,8 @@
 
 **An MCP server that lets an AI agent find tech jobs in Africa.** Free, open source, zero dependencies.
 
+**Landing page: <https://alfredshingai.dev/africa-jobs-mcp/>** — what it is, how to connect your agent, and a live search over the index.
+
 It is a daily index of the job boards African employers publish themselves — fintechs in Lagos and Nairobi, banks in Cairo and Johannesburg, startups in Accra, Dakar and Kigali — rebuilt from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday boards, and exposed as five tools any MCP client can call: Claude Desktop, Cursor, Zed, Continue, or an agent you wrote.
 
 ```
@@ -46,6 +48,22 @@ node scripts/serve-http.mjs --port 8787
 ```
 
 The server binds to `127.0.0.1` by default. To expose it publicly, put it behind a reverse proxy with authentication and pass `--host 0.0.0.0`; see [SECURITY.md](SECURITY.md).
+
+### Host it yourself
+
+A `Dockerfile` (with the committed index baked in, `curl` for the Workday crawler) plus ready-made configs for [Fly.io](fly.toml) and [Render](render.yaml):
+
+```bash
+# Fly.io — region johannesburg, scales to zero, free-tier machine
+fly launch --no-deploy && fly deploy        # endpoint: https://<app>.fly.dev/mcp
+
+# Render — New → Blueprint → render.yaml    # endpoint: https://<service>.onrender.com/mcp
+
+# anywhere with Docker
+docker build -t africa-jobs-mcp . && docker run -p 8787:8787 africa-jobs-mcp
+```
+
+A hosted endpoint's data is only as fresh as the image: redeploy after the daily crawl, or mount a fresh `jobs.json` / `descriptions.json` at `/app/data` (`AFRICA_JOBS_DATA_DIR`). Add the URL to `server.json` (`remotes`) and the landing page once it is live. There is no authentication built in — the server is read-only and holds no user data, but put a rate limit in front of it.
 
 ### Use the data without MCP
 

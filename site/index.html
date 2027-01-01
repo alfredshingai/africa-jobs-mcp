@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>africa-jobs — Tech jobs across Africa, inside your AI agent</title>
+<meta name="description" content="A free, open-source MCP server that lets Claude, Cursor, VS Code or any AI agent find tech jobs across Africa: 400+ live postings from employers' own job boards in 22 countries, rebuilt daily. No account, no API key, nothing about you is stored.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="africa-jobs — Tech jobs across Africa, inside your AI agent">
+<meta property="og:description" content="Free, open-source MCP server. Ask your agent for senior backend roles in Lagos or data jobs in Nairobi; get real postings from the employers' own boards.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23c2410c'/%3E%3Cpath d='M50 18l9 21 23 2-17 15 5 22-20-12-20 12 5-22-17-15 23-2z' fill='%23fbf8f3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"africa-jobs-mcp","applicationCategory":"DeveloperApplication","operatingSystem":"Any (MCP server, Node.js 20+)","description":"Open-source MCP server that lets AI agents find tech jobs across Africa from employers' own job boards.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","url":"https://github.com/alfredshingai/africa-jobs-mcp","sameAs":"https://github.com/alfredshingai/africa-jobs-mcp"}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./" aria-label="africa-jobs home"><span class="brand-mark" aria-hidden="true">★</span>africa-jobs<span class="brand-dot">.mcp</span></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#connect">Connect</a>
+      <a href="#try">Try it</a>
+      <a href="#tools">Tools</a>
+      <a href="#inside">What's inside</a>
+      <a href="#employers">For employers</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-ghost btn-small" href="https://github.com/alfredshingai/africa-jobs-mcp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      GitHub</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span>Live index · rebuilt every day · <span data-stat="postings">406</span> open postings</span></p>
+      <h1>Tech jobs across Africa, <em>inside your AI agent.</em></h1>
+      <p class="lede">A free, open-source MCP server. Ask your agent for senior backend roles in Lagos, data jobs in Nairobi or hybrid fintech work in Accra — and get real postings from the employers' own job boards, with the link to apply. No account. No API key.</p>
+
+      <div class="tabs" id="connect-tabs">
+        <div class="tab-list" role="tablist" aria-label="Choose your MCP client">
+          <button role="tab" aria-selected="true" aria-controls="panel-claude" id="tab-claude" class="tab">Claude Desktop</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-claude-code" id="tab-claude-code" class="tab" tabindex="-1">Claude Code</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-cursor" id="tab-cursor" class="tab" tabindex="-1">Cursor</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-vscode" id="tab-vscode" class="tab" tabindex="-1">VS Code</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-zed" id="tab-zed" class="tab" tabindex="-1">Zed</button>
+          <button role="tab" aria-selected="false" aria-controls="panel-http" id="tab-http" class="tab" tabindex="-1">Self-hosted HTTP</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-claude" aria-labelledby="tab-claude">
+          <p>Paste this into <code>claude_desktop_config.json</code> (Settings → Developer → Edit Config), then restart Claude Desktop.</p>
+<pre class="code" tabindex="0"><code>{
+  "mcpServers": {
+    "africa-jobs": {
+      "command": "npx",
+      "args": ["-y", "github:alfredshingai/africa-jobs-mcp"]
+    }
+  }
+}</code></pre>
+          <button class="btn btn-copy" data-copy>Copy config</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-claude-code" aria-labelledby="tab-claude-code" hidden>
+          <p>One command in your terminal:</p>
+<pre class="code" tabindex="0"><code>claude mcp add africa-jobs -- npx -y github:alfredshingai/africa-jobs-mcp</code></pre>
+          <button class="btn btn-copy" data-copy>Copy command</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-cursor" aria-labelledby="tab-cursor" hidden>
+          <p>Cursor → Settings → MCP → <em>Add new global MCP server</em> (or edit <code>~/.cursor/mcp.json</code>):</p>
+<pre class="code" tabindex="0"><code>{
+  "mcpServers": {
+    "africa-jobs": {
+      "command": "npx",
+      "args": ["-y", "github:alfredshingai/africa-jobs-mcp"]
+    }
+  }
+}</code></pre>
+          <button class="btn btn-copy" data-copy>Copy config</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-vscode" aria-labelledby="tab-vscode" hidden>
+          <p>Add to <code>.vscode/mcp.json</code> in your workspace, or run <em>MCP: Add Server</em> from the Command Palette:</p>
+<pre class="code" tabindex="0"><code>{
+  "servers": {
+    "africa-jobs": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "github:alfredshingai/africa-jobs-mcp"]
+    }
+  }
+}</code></pre>
+          <button class="btn btn-copy" data-copy>Copy config</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-zed" aria-labelledby="tab-zed" hidden>
+          <p>In Zed's <code>settings.json</code>:</p>
+<pre class="code" tabindex="0"><code>{
+  "context_servers": {
+    "africa-jobs": {
+      "command": {
+        "path": "npx",
+        "args": ["-y", "github:alfredshingai/africa-jobs-mcp"]
+      }
+    }
+  }
+}</code></pre>
+          <button class="btn btn-copy" data-copy>Copy config</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-http" aria-labelledby="tab-http" hidden>
+          <p>Run the Streamable HTTP server yourself (Node.js 20+, no install step), then point any MCP client at it. Bind to <code>0.0.0.0</code> only behind a proxy with authentication.</p>
+<pre class="code" tabindex="0"><code>git clone https://github.com/alfredshingai/africa-jobs-mcp
+cd africa-jobs-mcp
+node scripts/serve-http.mjs --port 8787
+# endpoint: http://127.0.0.1:8787/mcp
+
+{ "mcpServers": { "africa-jobs": { "url": "http://127.0.0.1:8787/mcp" } } }</code></pre>
+          <button class="btn btn-copy" data-copy>Copy commands</button>
+        </div>
+      </div>
+
+      <ul class="reassure">
+        <li>Free &amp; open source (MIT)</li>
+        <li>No account, no API key</li>
+        <li>Nothing about you is stored or sent</li>
+        <li>Zero dependencies</li>
+      </ul>
+    </div>
+
+    <div class="hero-demo" aria-label="Example of a conversation with an agent">
+      <div class="window">
+        <div class="window-bar"><span></span><span></span><span></span><span class="window-title">claude · connected to africa-jobs</span></div>
+        <div class="chat">
+          <p class="chat-user"><strong>You</strong> Find senior backend roles in Lagos or Nairobi that mention .NET or Python. Remote or hybrid is fine.</p>
+          <p class="chat-tool"><strong>Agent</strong> <span class="tool-name">search_jobs</span> <code>{ role: "software-engineering", level: "senior", country: "NG,KE", must_have: ["python", ".net"], workplace: "remote,hybrid" }</code></p>
+          <div class="chat-results" id="hero-results" aria-live="polite">
+            <p class="muted">Loading live postings…</p>
+          </div>
+          <p class="chat-agent"><strong>Agent</strong> Here are the matches with the employer's own page for each. Want the full text of any of them, or the same search for Ghana?</p>
+        </div>
+      </div>
+      <p class="hero-note">The agent never applies for you. Every result links to the employer's page.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients" aria-label="Works with">
+  <div class="wrap">
+    <p class="clients-title">Works with the agents you already use</p>
+    <ul class="chips">
+      <li>Claude Desktop</li><li>Claude Code</li><li>Cursor</li><li>VS Code Copilot</li><li>Windsurf</li><li>Zed</li><li>Cline</li><li>Continue</li><li>Gemini CLI</li><li>Codex CLI</li><li>OpenCode</li><li>Anything that speaks MCP</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how">
+  <div class="wrap">
+    <h2>Set up once. Then just ask.</h2>
+    <p class="section-lede">No coding beyond pasting a config. If you can copy and paste, you can do this.</p>
+    <ol class="steps">
+      <li>
+        <span class="step-num">01</span>
+        <h3>Connect</h3>
+        <p>Add the two-line config to your MCP client. The server runs locally on your machine over stdio — there is nothing to sign up for.</p>
+      </li>
+      <li>
+        <span class="step-num">02</span>
+        <h3>Ask in plain language</h3>
+        <p>“Data roles in Accra”, “remote DevOps jobs for a Nairobi startup”, “which fintechs in Lagos are hiring senior engineers?” Your agent turns that into the right tool call.</p>
+      </li>
+      <li>
+        <span class="step-num">03</span>
+        <h3>Open the employer's page</h3>
+        <p>Each result carries the employer's own link and, on request, the full posting text. Confirm the details there and apply. The server never applies on your behalf.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- TRY IT -->
+<section class="section section-alt" id="try">
+  <div class="wrap">
+    <h2>Try the index right now</h2>
+    <p class="section-lede">This is the same public data the MCP server reads, searched in your browser. Nothing is sent anywhere.</p>
+    <form class="filters" id="filters">
+      <label>Country <select id="f-country"><option value="">All countries</option></select></label>
+      <label>Role <select id="f-role"><option value="">All roles</option></select></label>
+      <label>Workplace <select id="f-workplace"><option value="">Any</option><option value="remote">Remote</option><option value="hybrid">Hybrid</option><option value="onsite">On-site</option></select></label>
+      <label>Level <select id="f-level"><option value="">Any</option></select></label>
+      <label class="grow">Keyword <input id="f-q" type="search" placeholder="python, fintech, Lagos…"></label>
+      <label class="check"><input id="f-tech" type="checkbox" checked> Technical roles only</label>
+    </form>
+    <p class="result-count" id="result-count" aria-live="polite">Loading the index…</p>
+    <ol class="results" id="results"></ol>
+    <p class="center"><button class="btn btn-ghost" id="more" hidden>Show more</button></p>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="section" id="tools">
+  <div class="wrap">
+    <h2>Everything your agent can do</h2>
+    <p class="section-lede">Five read-only tools. Nothing is written anywhere; the server has no network access at query time.</p>
+    <div class="cards">
+      <article class="card tool">
+        <h3><code>search_jobs</code></h3>
+        <p>Filter by country, region, city, workplace, role family, seniority, employment type, employer, skills, minimum salary and posting age. Results are spread across employers, and when nothing matches it tells the agent which filter to relax.</p>
+        <pre class="code small" tabindex="0"><code>search_jobs({
+  country: "KE", role: "data",
+  must_have: ["sql"], limit: 10
+})</code></pre>
+      </article>
+      <article class="card tool">
+        <h3><code>get_jobs</code></h3>
+        <p>Full record and the complete text of up to 25 postings, so the agent can judge fit or tailor a CV with you — without you leaving the chat.</p>
+        <pre class="code small" tabindex="0"><code>get_jobs({ ids: ["ashby:m-kopa:8efb41e5…"] })</code></pre>
+      </article>
+      <article class="card tool">
+        <h3><code>match_jobs</code></h3>
+        <p>Ranks postings by how many of the skills they name you offer. Send a list of skills — never a CV. The agent's side keeps the rest.</p>
+        <pre class="code small" tabindex="0"><code>match_jobs({
+  skills: ["python", "django", "aws", "sql"]
+})</code></pre>
+      </article>
+      <article class="card tool">
+        <h3><code>similar_jobs</code></h3>
+        <p>Postings in the same role as one you like, in the same country or remote. The “more like this” button for job hunting.</p>
+        <pre class="code small" tabindex="0"><code>similar_jobs({ id: "lever:mamamoney:…", country: "ZA" })</code></pre>
+      </article>
+      <article class="card tool">
+        <h3><code>list_filters</code></h3>
+        <p>What the index contains and what the filters accept — countries, cities, roles, employers, skills, each with counts. The agent calls it first so it never guesses a value.</p>
+        <pre class="code small" tabindex="0"><code>list_filters({})</code></pre>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="section section-alt" id="inside">
+  <div class="wrap">
+    <h2>What's inside — honestly</h2>
+    <p class="section-lede">The numbers below are read live from the published index. The list of employers is the project's main asset and grows one pull request at a time.</p>
+    <div class="stats">
+      <div class="stat"><span class="stat-num" data-stat="postings">406</span><span class="stat-label">open postings</span></div>
+      <div class="stat"><span class="stat-num" data-stat="employers">27</span><span class="stat-label">employers hiring today</span></div>
+      <div class="stat"><span class="stat-num" data-stat="countries">22</span><span class="stat-label">African countries</span></div>
+      <div class="stat"><span class="stat-num" data-stat="tech">95</span><span class="stat-label">technical roles</span></div>
+      <div class="stat"><span class="stat-num" data-stat="listed">64</span><span class="stat-label">employers listed</span></div>
+      <div class="stat"><span class="stat-num" data-stat="boards">68</span><span class="stat-label">job boards read daily</span></div>
+    </div>
+    <div class="inside-grid">
+      <div>
+        <h3>By country</h3>
+        <div class="bars" id="bars-country"></div>
+      </div>
+      <div>
+        <h3>By role</h3>
+        <div class="bars" id="bars-role"></div>
+      </div>
+    </div>
+    <h3>Employers with open postings</h3>
+    <ul class="chips chips-employers" id="employer-chips"></ul>
+    <p class="muted small">Index as of <span id="as-of">—</span>. Postings from employers' own boards on Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday. Data: <a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/LICENSE-DATA" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="section" id="trust">
+  <div class="wrap">
+    <h2>Built to be trusted with your job hunt</h2>
+    <div class="cards four">
+      <article class="card">
+        <h3>Open and auditable</h3>
+        <p>Every line is public: how boards are read, how a posting is classified, how a location is resolved. If a result looks wrong, you can read why and fix it.</p>
+      </article>
+      <article class="card">
+        <h3>Polite by design</h3>
+        <p>Only employers' own public boards, under each platform's robots.txt, one request at a time per host. No logins, no CAPTCHA bypass, no aggregator scrapes.</p>
+      </article>
+      <article class="card">
+        <h3>Your data stays with you</h3>
+        <p>The server has no accounts, no telemetry and no network at query time. <code>match_jobs</code> takes a list of skills, not a CV — and the instructions tell agents not to send personal details.</p>
+      </article>
+      <article class="card">
+        <h3>Honest about gaps</h3>
+        <p>Coverage is strongest in Nigeria, South Africa, Kenya and Egypt. Few African postings publish a salary, so <code>min_salary</code> can only ever match those — and says so. Postings older than 90 days are hidden by default.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FOR EMPLOYERS -->
+<section class="section section-alt" id="employers">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">For employers</p>
+      <h2>List your jobs where the agents are looking.</h2>
+      <p class="lede">If your company publishes its roles on Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee or Workday, adding it takes two lines and a pull request — or an issue with your careers page link.</p>
+      <p>Not sure which platform you use? The project ships a tool that finds and verifies the board for you.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Read the guide</a>
+        <a class="btn btn-ghost" href="https://github.com/alfredshingai/africa-jobs-mcp/issues/new?title=Add+%3Ccompany+name%3E&body=Company%3A%20%0AWebsite%3A%20%0ACareers%20page%3A%20%0AHeadquarters%20country%3A%20%0AType%3A%20tech_company%20%2F%20enterprise%20%2F%20ngo%20%2F%20global" target="_blank" rel="noopener">Request your company</a>
+      </div>
+    </div>
+    <div>
+<pre class="code" tabindex="0"><code># find and verify the board
+node scripts/discover.mjs https://your-company.com
+
+# sources/companies.json
+{ "slug": "example", "name": "Example",
+  "website": "https://example.com", "hq": "NG",
+  "type": "tech_company",
+  "boards": [ { "ats": "greenhouse",
+                "board": "example" } ] }</code></pre>
+      <button class="btn btn-copy" data-copy>Copy snippet</button>
+      <p class="muted small">Employers keep the rights to their posting text and can ask to be removed at any time; the entry is deleted on the next rebuild.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOR DEVELOPERS -->
+<section class="section" id="developers">
+  <div class="wrap">
+    <p class="eyebrow">For developers</p>
+    <h2>Use the data without an agent.</h2>
+    <div class="cards three">
+      <article class="card">
+        <h3>Plain JSON, daily</h3>
+        <p><a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/data/jobs.json" target="_blank" rel="noopener"><code>data/jobs.json</code></a> has one record per posting; <code>data/descriptions.json</code> has the text. Committed every day at 04:23 UTC. Take them.</p>
+      </article>
+      <article class="card">
+        <h3>Streamable HTTP</h3>
+        <p>Self-host the same server over HTTP with <code>node scripts/serve-http.mjs</code>. JSON-RPC 2.0, JSON or SSE responses, CORS enabled. A Dockerfile is included.</p>
+      </article>
+      <article class="card">
+        <h3>Two licences, clearly split</h3>
+        <p>Code is MIT. Data is CC BY-SA 4.0: credit the project and share alike. Posting text remains the employer's.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta">
+  <div class="wrap center">
+    <h2>Give your agent the African job market.</h2>
+    <p class="lede">Free forever. Open source. Rebuilt daily.</p>
+    <div class="btn-row center">
+      <button class="btn btn-large" data-copy-target="#panel-claude code">Copy the Claude config</button>
+      <a class="btn btn-ghost btn-large" href="https://github.com/alfredshingai/africa-jobs-mcp" target="_blank" rel="noopener">Star on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <h2>Questions, answered</h2>
+    <details><summary>What is an MCP server?</summary><p>Model Context Protocol is the open standard that lets AI assistants — Claude, Cursor, VS Code and others — call external tools. An MCP server is a small program that exposes those tools. This one exposes five for searching African tech jobs. Once added, your agent can call it whenever a question involves finding work.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. The code is MIT-licensed and the data is published under CC BY-SA 4.0. There is no paid tier, no account and no API key. It costs nothing to run because it runs on your machine and only reads a file.</p></details>
+    <details><summary>Where does the data come from?</summary><p>Only from the public job boards employers publish themselves on hiring platforms such as Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday. No aggregators, no scraped social networks, nothing behind a login. Every result links back to the employer's page.</p></details>
+    <details><summary>Which AI assistants work with it?</summary><p>Anything that supports MCP: Claude Desktop, Claude Code, Cursor, VS Code (Copilot), Windsurf, Zed, Cline, Continue, Gemini CLI, Codex CLI, OpenCode, and agents you build yourself. If your client accepts a <code>command</code> or a <code>url</code>, it works.</p></details>
+    <details><summary>Does it apply for me?</summary><p>No. It finds and shows postings and can draft materials with you, but every application is made by you on the employer's own page. Automatic application assistance is planned for a later phase, and only ever with your explicit confirmation per application.</p></details>
+    <details><summary>What happens to my CV and personal details?</summary><p>They never reach the server. <code>match_jobs</code> accepts a list of skills, not a CV, and the server's instructions tell agents not to send personal details. The server stores nothing, logs nothing and makes no network calls at query time.</p></details>
+    <details><summary>Why “tech jobs in Africa” rather than all jobs in Africa?</summary><p>Because that is where the open, structured data is: tech-industry employers publish on platforms with public boards. The index covers every role at African tech companies (including sales, HR and finance), technical roles at banks, telcos and NGOs, and Africa-based roles at global companies. “Every job in Africa” would mean scraping portals that forbid it — which this project will not do.</p></details>
+    <details><summary>How fresh is it?</summary><p>Rebuilt once a day from every board, at 04:23 UTC. Each posting records when it was first and last seen; a board that fails to answer keeps its postings, marked stale, for up to a week. Search hides postings older than 90 days by default, and talent-pool entries like “future opportunities” are excluded.</p></details>
+    <details><summary>Why are salaries often missing?</summary><p>Because most African employers do not publish them. When a posting states pay, it is parsed with its currency and period; the server never converts currencies or guesses. A search with <code>min_salary</code> reports how many postings could never match for this reason.</p></details>
+    <details><summary>My company isn't listed. Can I add it?</summary><p>Please do. Add two lines to <code>sources/companies.json</code> and open a pull request, or open an issue with your careers page. The guide walks through it, and a tool verifies the board for you.</p></details>
+    <details><summary>Can I host it, or build on the data?</summary><p>Yes. Clone the repo and run <code>node scripts/serve-http.mjs</code> for a Streamable HTTP endpoint (a Dockerfile is included), or read <code>data/jobs.json</code> directly under CC BY-SA 4.0.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">★</span>africa-jobs<span class="brand-dot">.mcp</span></a>
+      <p class="muted small">Tech-industry jobs across Africa for AI agents.<br>Index as of <span id="as-of-footer">—</span>.</p>
+    </div>
+    <nav class="footer-links" aria-label="Project links">
+      <a href="https://github.com/alfredshingai/africa-jobs-mcp" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">Methodology</a>
+      <a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing</a>
+      <a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a>
+      <a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/LICENSE" target="_blank" rel="noopener">MIT (code)</a>
+      <a href="https://github.com/alfredshingai/africa-jobs-mcp/blob/main/LICENSE-DATA" target="_blank" rel="noopener">CC BY-SA 4.0 (data)</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="./assets/app.js" defer></script>
+</body>
+</html>

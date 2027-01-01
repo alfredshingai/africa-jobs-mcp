@@ -1,0 +1,4 @@
+# Files needed to build the Docker image are copied explicitly; nothing here should end up in the image.
+_site/
+node_modules/
+*.log

@@ -1,0 +1,12 @@
+# Render configuration (Blueprint) for a hosted Streamable HTTP endpoint.
+#   Repository → New → Blueprint → this file. Free instance type is enough: the server is a
+#   read-only process over two JSON files.
+services:
+  - type: web
+    name: africa-jobs-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8787
