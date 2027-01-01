@@ -106,6 +106,7 @@ test("recruitee: country codes, workplace flags, employment codes, company name"
 test("smartrecruiters: listing groups, keep-filter by title, posting microdata, opt-out list", async () => {
   const listing = await fixture("smartrecruiters-listing.html");
   const posting = await fixture("smartrecruiters-posting.html");
+  assert.doesNotMatch(posting, /AIza[A-Za-z0-9_-]{30,}/, "captured fixture has no embedded Google API key");
   const http = fakeClient([
     [/careers\.smartrecruiters\.com\/renda\/?$/, listing],
     [/jobs\.smartrecruiters\.com\/renda\//, posting],
